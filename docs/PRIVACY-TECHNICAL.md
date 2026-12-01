@@ -17,7 +17,7 @@
 > Die Abschnitte unten beschreiben teils noch den Stand bei Vercel (18.11.2026); wo sie Vercel nennen, gilt jetzt das hier Gesagte.
 
 
-Stand: 18.11.2026 · gehört zu `datenschutz/index.html` (öffentlich unter `/datenschutz/`).
+Stand: 01.12.2026 · gehört zu `datenschutz/index.html` (öffentlich unter `/datenschutz/`).
 Diese Datei und `CLAUDE.md` werden nicht deployt (`.vercelignore`).
 
 ## Hosting und Auslieferung (ermittelt, nicht vollständig aus dem Repo ableitbar)
